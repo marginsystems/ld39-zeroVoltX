@@ -7,7 +7,7 @@ class Assets {
 	public static var music : dn.heaps.Sfx;
 
 	public static function init() {
-		font = hxd.Res.minecraftiaOutline.toFont();
+		font = hxd.Res.pixelifyOutline.toFont();
 		tiles = dn.heaps.assets.Atlas.load("tiles.atlas");
 
 		Sfx.setGroupVolume(0,1);
